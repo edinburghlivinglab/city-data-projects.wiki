@@ -15,3 +15,5 @@ This page lists a variety of projects which will contribute to improving City of
 ##Regularising Data Schemas
 
 ##Data Cleaning
+
+### Normalise the postcodes in library borrowing data
