@@ -8,7 +8,10 @@ This page lists a variety of projects which will contribute to improving City of
 
 ##Linking Datasets
 
+##Extracting Edinburgh-specific Datasets
 
 #Unpublished Datasets
 
-##
+##Regularising Data Schemas
+
+##Data Cleaning
